@@ -155,7 +155,7 @@ export function Education() {
                         </span>
                       )}
                       <p className="text-xs text-indigo-400 mt-1.5">{cert.issuer}</p>
-                      <p className="text-xs text-slate-600 mt-0.5">{cert.year}</p>
+                
                     </div>
                     <div className="flex items-center gap-2 mt-3 pt-3 border-t border-slate-800/60">
                       {hasImage && (
@@ -368,7 +368,7 @@ function FeaturedCard({
               </p>
             )}
             <p className="text-sm text-indigo-400 mt-2">{cert.issuer}</p>
-            <p className="text-xs text-slate-600 mt-0.5">{cert.year}</p>
+         
             <p className="text-sm text-slate-400 leading-relaxed mt-4">
               Facilitated ideation and rapid prototyping sessions, guiding teams from concept to
               working prototype — a collaboration between GIZ, TechRwanda, and Rwanda Coding Academy.
