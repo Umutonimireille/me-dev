@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.kwizera.dev)",
+      "WebFetch(domain:github.com)",
+      "WebSearch",
+      "Bash(npm install:*)",
+      "Bash(curl -s \"https://murika.rw/_next/static/chunks/eb5c283bcf5fe3ff.js\")",
+      "Bash(npm run:*)",
+      "Bash(grep -v \"^d.*\\\\.$\")",
+      "mcp__ide__getDiagnostics",
+      "Read(//c/Users/mirei/OneDrive/Documents/Projects/**)"
+    ]
+  }
+}
